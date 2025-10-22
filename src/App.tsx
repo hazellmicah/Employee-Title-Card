@@ -39,9 +39,7 @@ return (
         <div className="flex justify-between mb-4 rounded-r-full">
           <div className="p-2 bg-blue-500 w-80 rounded-l-xl outline outline-blue-500">
             <h1 className="text-4xl text-white p-5 w-100">{quotes[1].name}</h1>
-            <h2 className="text-xl text-gray-400 pl-4">{quotes[1].title}</h2>
-            {/* help */}
-            <h3 className="text-xl text-gray-400 pl-4 mb-3"></h3>              
+            <h2 className="text-xl text-gray-400 pl-4">{quotes[1].title}</h2>         
           </div>
 
           
